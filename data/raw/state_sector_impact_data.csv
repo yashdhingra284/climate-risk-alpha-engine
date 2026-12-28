@@ -1,0 +1,22 @@
+State,Sector,NSE_Ticker,Impact_Type
+Odisha,Steel_Infra,TATASTEEL.NS,Reconstruction
+Odisha,Cement,ULTRACEMCO.NS,Reconstruction
+Odisha,Ports,ADANIPORTS.NS,Disruption
+Gujarat,Ports,ADANIPORTS.NS,Disruption
+Gujarat,Cement,AMBUJACEM.NS,Reconstruction
+Gujarat,Infra,LT.NS,Reconstruction
+Gujarat,Agri,UPL.NS,Commodity_Risk
+Maharashtra,Infra,LT.NS,Reconstruction
+Maharashtra,Insurance,ICICIGI.NS,Claim_Risk
+Maharashtra,Insurance,NIACL.NS,Claim_Risk
+Tamil Nadu,Ports,ADANIPORTS.NS,Disruption
+Tamil Nadu,Cement,ULTRACEMCO.NS,Reconstruction
+Tamil Nadu,Agri,COROMANDEL.NS,Commodity_Risk
+Kerala,Agri,ITC.NS,Commodity_Risk
+Kerala,Logistics,CONCOR.NS,Disruption
+Punjab,Agri,ITC.NS,Commodity_Risk
+Punjab,Agri,UPL.NS,Commodity_Risk
+Andhra Pradesh,Ports,ADANIPORTS.NS,Disruption
+Andhra Pradesh,Agri,COROMANDEL.NS,Commodity_Risk
+West Bengal,Steel_Infra,TATASTEEL.NS,Reconstruction
+West Bengal,Logistics,CONCOR.NS,Disruption
