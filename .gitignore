@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Raw licensed data & large generated files
+data/raw/*.xlsx
+data/raw/public_emdat_*.csv
+data/processed/*.csv
+
+# VS Code / OS
+.vscode/
+.DS_Store
